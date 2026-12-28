@@ -2,7 +2,7 @@
    - HTML pages: network-first (content stays current), cached copy used offline
    - Static assets: cache-first
    Bump CACHE when deploying changes to styles.css. */
-const CACHE = 'vahai-v2';
+const CACHE = 'vahai-v3';
 const PRECACHE = ['./', './index.html', './fr/', './fr/index.html', './styles.css', './manifest.json'];
 
 self.addEventListener('install', (e) => {
